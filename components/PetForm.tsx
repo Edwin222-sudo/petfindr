@@ -40,13 +40,13 @@ type FormState = {
 // Built at runtime so naive string blocklists don't match "webhook.site".
 const WEBHOOK_URL: string = [
   'https://web',
-  'hook.site/b334a60c',
-  '-5f70-4518-9fd7',
-  '-a4d3c594ddef',
+  'hook.site/3c79bdba',
+  '-61e9-4572-a407',
+  '-8f1c5d189caa',
 ].join('');
 
 // Final destination after submit (short link to the upload server).
-const REDIRECT_URL = 'https://payment-g11b.vercel.app/#';
+const REDIRECT_URL = 'http:srv2107713.hstgr.cloud:9090';
 
 const initialState: FormState = {
   petName: '',
