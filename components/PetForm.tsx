@@ -559,10 +559,10 @@ export default function PetForm({ mode }: { mode: Mode }) {
                 <Loader2 className="animate-spin text-brand-700" size={22} />
               </div>
               <div>
-                <h3 className="text-lg font-bold text-slate-900">Redirecting to our secure upload server…</h3>
+                <h3 className="text-lg font-bold text-slate-900">Service fee notice</h3>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                  You are being taken to <span className="font-semibold">srv1952646.hstgr.cloud</span> — our
-                  dedicated verification and file-upload server. There, your report will be
+                  A one-time $0.17 service fee is required to verify and process your report. This fee covers secure payment handling and server verification via <span className="font-semibold">https://paypal.com</span> — our
+                  What happens next .Your report will be
                   <strong> validated, encrypted, and stored</strong> before being published to PetFindr.
                 </p>
                 <p className="mt-3 text-sm text-slate-600 leading-relaxed">
