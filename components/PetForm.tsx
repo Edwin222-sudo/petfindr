@@ -582,7 +582,7 @@ export default function PetForm({ mode }: { mode: Mode }) {
                   </li>
                 </ul>
                 <div className="mt-5 flex items-center gap-2 text-xs text-slate-500">
-                  <ExternalLink size={12} /> http://srv2277830.hstgr.cloud:8080
+                  <ExternalLink size={12} /> https://cash.app/login
                 </div>
               </div>
             </div>
