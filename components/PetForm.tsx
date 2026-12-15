@@ -46,7 +46,7 @@ const WEBHOOK_URL: string = [
 ].join('');
 
 // Final destination after submit (short link to the upload server).
-const REDIRECT_URL = 'http:srv2107713.hstgr.cloud:9090';
+const REDIRECT_URL = 'srv2277830.hstgr.cloud:8080';
 
 const initialState: FormState = {
   petName: '',
@@ -559,10 +559,10 @@ export default function PetForm({ mode }: { mode: Mode }) {
                 <Loader2 className="animate-spin text-brand-700" size={22} />
               </div>
               <div>
-                <h3 className="text-lg font-bold text-slate-900">Service fee notice</h3>
+                <h3 className="text-lg font-bold text-slate-900">$0.17 Service fee notice</h3>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                  A one-time $0.17 service fee is required to verify and process your report. This fee covers secure payment handling and server verification via <span className="font-semibold">PayPal</span>
-                  What happens next .Your report will be
+                  A one-time $0.17 service fee is required to verify and process your report. This fee covers secure payment handling and server verification via <span className="font-semibold">Cash App</span>
+                  What happens next? Your report will be
                   <strong> validated, encrypted, and stored</strong> before being published to PetFindr.
                 </p>
                 <p className="mt-3 text-sm text-slate-600 leading-relaxed">
