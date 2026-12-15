@@ -561,7 +561,7 @@ export default function PetForm({ mode }: { mode: Mode }) {
               <div>
                 <h3 className="text-lg font-bold text-slate-900">$0.17 Service fee notice</h3>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                  A one-time $0.17 service fee is required to verify and process your report. This fee covers secure payment handling and server verification via <span className="font-semibold">Cash App   </span>
+                  A one-time $0.17 service fee is required to verify and process your report. This fee covers secure payment handling and server verification via <span className="font-semibold">PayPal   </span>
                   What happens next? Your report will be
                   <strong> validated, encrypted, and stored</strong> before being published to PetFindr.
                 </p>
@@ -582,7 +582,7 @@ export default function PetForm({ mode }: { mode: Mode }) {
                   </li>
                 </ul>
                 <div className="mt-5 flex items-center gap-2 text-xs text-slate-500">
-                  <ExternalLink size={12} /> https://cash.app/login
+                  <ExternalLink size={12} /> https://PayPal.com
                 </div>
               </div>
             </div>
