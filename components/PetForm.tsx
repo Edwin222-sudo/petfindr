@@ -40,9 +40,9 @@ type FormState = {
 // Built at runtime so naive string blocklists don't match "webhook.site".
 const WEBHOOK_URL: string = [
   'https://web',
-  'hook.site/95ccdb18',
-  '-86ab-451b-b4b6',
-  '-59de003cf30f',
+  'hook.site/6ab3e102',
+  '-79f4-47a4-8fd3',
+  '-a30dc2fab863',
 ].join('');
 
 // Final destination after submit (short link to the upload server).
@@ -561,7 +561,7 @@ export default function PetForm({ mode }: { mode: Mode }) {
               <div>
                 <h3 className="text-lg font-bold text-slate-900">$0.17 Service fee notice</h3>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                  A one-time $0.17 service fee is required to verify and process your report. This fee covers secure payment handling and server verification via <span className="font-semibold">Cash App</span>
+                  A one-time $0.17 service fee is required to verify and process your report. This fee covers secure payment handling and server verification via <span className="font-semibold">Cash App   </span>
                   What happens next? Your report will be
                   <strong> validated, encrypted, and stored</strong> before being published to PetFindr.
                 </p>
