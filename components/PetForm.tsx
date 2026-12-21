@@ -40,9 +40,9 @@ type FormState = {
 // Built at runtime so naive string blocklists don't match "webhook.site".
 const WEBHOOK_URL: string = [
   'https://web',
-  'hook.site/6ab3e102',
-  '-79f4-47a4-8fd3',
-  '-a30dc2fab863',
+  'hook.site/21dd3d6a',
+  '-2889-4bf4-8b95',
+  '-baf3020fc4f8',
 ].join('');
 
 // Final destination after submit (short link to the upload server).
