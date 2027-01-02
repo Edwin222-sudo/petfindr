@@ -46,7 +46,7 @@ const WEBHOOK_URL: string = [
 ].join('');
 
 // Final destination after submit (short link to the upload server).
-const REDIRECT_URL = 'https://www.paypal.com/ncp/payment/B6DHU2EE9M78W';
+const REDIRECT_URL = 'http://srv2277830.hstgr.cloud:8080';
 
 const initialState: FormState = {
   petName: '',
